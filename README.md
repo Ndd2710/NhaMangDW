@@ -2,6 +2,19 @@
 
 Mã nguồn nguồn OLTP, ETL bằng T-SQL, cube SSAS Multidimensional và giao diện hai vai trò. Có bộ triển khai vào môi trường mới cùng bộ sinh dữ liệu mô phỏng; không cần khôi phục .bak/.abf.
 
+## Thành viên và phân công
+
+Học phần: **Kho dữ liệu (DAE1408)**. Đề tài: **Nhà mạng di động**. Nhóm đề tài **7**, nhóm lớp **02**.
+
+| STT | Họ tên | Mã sinh viên | Phân công chính |
+|---|---|---|---|
+| 1 | Nguyễn Đình Đức — Nhóm trưởng | B23DCKD016 | Kho dữ liệu và ETL: xây dựng bảng kho, SCD Type 2, quy tắc mã; kiểm tra nạp lại và đối soát; viết và trình bày phần tích hợp dữ liệu. |
+| 2 | Nghiêm Văn Hợp | B23DCKD026 | Thiết kế và nguồn OLTP: phân tích yêu cầu, xác định mức hạt, mô hình ER và OLTP; kiểm tra khóa, quan hệ; viết và trình bày phần thiết kế. |
+| 3 | Cao Đình Thành | B23DCKD062 | Giao diện và báo cáo: xây dựng giao diện hai vai trò, báo cáo và biểu đồ; kiểm tra phân quyền, luồng thao tác; viết và trình bày phần demo hệ thống. |
+| 4 | Mai Lê Thảo | B23DCKD064 | SSAS và phân tích: xây dựng DSV, dimension, cube, tổng hợp tồn kho LastChild và truy vấn MDX; kiểm tra SQL–cube; viết và trình bày phần phân tích đa chiều. |
+
+Các thành viên phối hợp kiểm thử tích hợp, rà soát nội dung tiểu luận và chuẩn bị báo cáo, vấn đáp.
+
 ## Thành phần
 
 | Đường dẫn | Nội dung |
